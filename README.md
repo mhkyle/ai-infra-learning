@@ -19,6 +19,8 @@
 
 阶段 0 的详细问答、分层表格与 Mermaid 图示见 [GPU 节点全栈：从物理卡到 Pod](doc/phase-0/GPU-stack-overview.md)。
 
+阶段 1 的硬件笔记见 [GPU 硬件基础](doc/phase-1/GPU-hardware.md)，覆盖 SM、Occupancy、HBM、显存带宽与常见监控指标。
+
 ## 仓库内容
 
 ```text
@@ -26,8 +28,10 @@
 ├── README.md
 └── doc/
     ├── RoadMap.md                     # 学习路线图（主文档）
-    └── phase-0/
-        └── GPU-stack-overview.md      # 阶段 0：GPU 全栈问答与图示
+    ├── phase-0/
+    │   └── GPU-stack-overview.md      # 阶段 0：GPU 全栈问答与图示
+    └── phase-1/
+        └── GPU-hardware.md            # 阶段 1：SM、HBM 与显存带宽
 ```
 
 后续的实验代码、脚本和排障笔记会按阶段补充到 `doc/` 下的对应目录。
@@ -35,7 +39,7 @@
 ## 如何使用
 
 1. 先通读 [doc/RoadMap.md](doc/RoadMap.md)，建立整体认知。
-2. 从 [阶段 0 全栈问答](doc/phase-0/GPU-stack-overview.md) 开始，理解每一层的职责边界。
+2. 从 [阶段 0 全栈问答](doc/phase-0/GPU-stack-overview.md) 和 [阶段 1 硬件笔记](doc/phase-1/GPU-hardware.md) 开始，先建立全栈视角，再补齐 SM、HBM 与性能直觉。
 3. 按阶段推进，完成每个阶段的产出物并勾选自检清单。
 4. 完成路线图中的三个动手实验：GPU Operator 部署、共享模式隔离对比、Gang Scheduling 验证。
 5. 将实验代码、可复用脚本和排障记录按阶段归档，便于后续复现与对比。
