@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | [阶段 0](doc/RoadMap.md#phase-0) | 建立 GPU 节点全栈地图 | 能画出从物理 GPU 到 Pod 的完整层次图 |
 | [阶段 1](doc/RoadMap.md#phase-1) | GPU 硬件与性能直觉 | 能读懂规格表，判断 compute-bound / memory-bound |
-| [阶段 2](doc/RoadMap.md#phase-2) | K8s 如何看见和分配 GPU | 能部署 GPU Operator，解释 Device Plugin / DRA |
+| [阶段 2](doc/RoadMap.md#phase-2) | K8s 如何看见和分配 GPU | 能部署 GPU Operator，解释 Device Plugin / DRA（Dynamic Resource Allocation，动态资源分配） |
 | [阶段 3](doc/RoadMap.md#phase-3) | GPU 共享与隔离 | 能对比整卡、MIG、Time-Slicing、MPS、HAMi |
 | [阶段 4](doc/RoadMap.md#phase-4) | 调度器与队列 | 能画出训练 Job 从提交到 GPU 分配的链路 |
 | [阶段 5](doc/RoadMap.md#phase-5) | 可观测性与故障闭环 | 能用 DCGM / XID / NPD 完成观测、归因、隔离、恢复 |
